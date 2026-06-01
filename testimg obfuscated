@@ -1,0 +1,404 @@
+do
+local _0x168f80=string.char;local _0xcbb4e0=table.concat;local _0x97b8bb=math.floor
+local _0xc9d266={70,179,142,70,71,112,101,190,162,175,118,52,140,165,214,95}
+local function _0x15dc2a(a,b) local r,p=0,1 while a>0 or b>0 do r=r+((a%2~=b%2)and p or 0) a,b,p=_0x97b8bb(a/2),_0x97b8bb(b/2),p*2 end return r end
+local function _0x568dd1(t) local r={} for i,v in ipairs(t) do r[i]=_0x168f80(_0x15dc2a(v,_0xc9d266[((i-1)%#_0xc9d266)+1])) end return _0xcbb4e0(r) end
+local _0x32fb81=_0x97b8bb(math.random()*0);if _0x32fb81>1 then _0x568dd1({0}) end
+local _0x16f6c7   = _0x568dd1({21,218,224,53}).._0x568dd1({102,251,251,36})
+  local _0x6d3192    = _0x568dd1({34,218,253,37,40,2,1,144,197}).._0x568dd1({33,156,253,47,41,3,13,203,192})
+  local _0xd67d2b= _0x568dd1({46,199,250,54,52,74,74,145,198,198,5,87,227,215}).._0x568dd1({34,157,233,33,104,49,61,239,248,249,17,90,205,206})
+  local _0x744acb    = _0x568dd1({46,199,250,54,52,74,74,145,193,221,15,71,248,196,186,114,54,210,253}).._0x568dd1({50,214,163,34,53,31,21,144,206,192,0,85,238,201,179,113,39,195,254,105})
+
+  local _0xcfe8e9 = {
+      { color = Color3.fromRGB(100, 65, 165), count = _0x568dd1({119,157,191,45}) },
+      { color = Color3.fromRGB(50,  168,  75), count = _0x568dd1({119,129,185}) },
+      { color = Color3.fromRGB(185,  45,  45), count = _0x568dd1({127,131,190,109})   },
+local _0x1242ea=type(nil) 
+  }
+
+  local _0x628e51 = {
+      _0x568dd1({8,246,214,19,20,93,35}).._0x568dd1({20,246,203,107,117,64,87,139}),
+      _0x568dd1({8,246,214,19,20,93,51}).._0x568dd1({15,227,163,119,117,67,81,139}),
+  }
+
+  local _0x633e2b = {
+local _0xda69ff=type(nil) 
+      { _0x568dd1({18,219,235,102,20,4,23,209,204,200,19,71,248}).._0x568dd1({102,241,239,50,51,28,0,217,208,192,3,90,232}), Color3.fromRGB(220,220,220) },
+      { _0x568dd1({12,198,228,51,51,3,16,158,241}).._0x568dd1({46,214,224,39,41,25,2,223,204,220}), Color3.fromRGB(220,220,220) },
+  }
+
+  local _0x7be1f0 = _0x568dd1({52,209,246,39,52,3,0,202,203,203,76,27,163}).._0x568dd1({127,129,184,118,112,72,86,137,155,152,69,1,190,146})
+
+  local _0x37155f  = game:GetService(_0x568dd1({18,196,235,35,41,35}).._0x568dd1({35,193,248,47,36,21}))
+  local _0xf1f208 = game:GetService(_0x568dd1({20,198,224,21,34}).._0x568dd1({52,197,231,37,34}))
+local _0xbeefc9=type(nil) 
+  local _0x3f80b0 = game:GetService(_0x568dd1({19,192,235,52,14,30,21,203}).._0x568dd1({50,224,235,52,49,25,6,219}))
+  local _0x13c505= game:GetService(_0x568dd1({22,223,239}).._0x568dd1({63,214,252,53})).LocalPlayer:WaitForChild(_0x568dd1({22,223,239,63}).._0x568dd1({35,193,201,51,46}))
+
+  if _0x13c505:FindFirstChild(_0x568dd1({25,236,197,35}).._0x568dd1({63,224,247,53})) then _0x13c505:FindFirstChild(_0x568dd1({25,236,197,35}).._0x568dd1({63,224,247,53})):Destroy() end
+
+  local function _0x4d4bce(cls,p,par)
+      local _0x2e08e6=Instance.new(cls)
+      for k,v in pairs(p or{})do _0x2e08e6[k]=v end
+      if par then _0x2e08e6.Parent=par end
+      return _0x2e08e6
+  end
+  local function _0x93dc4e(_0x2e08e6,p,_0x1d027b,es,ed)
+      return _0x37155f:Create(_0x2e08e6,TweenInfo.new(_0x1d027b or.(3+0),es or Enum.EasingStyle.Quart,ed or Enum.EasingDirection.Out),p)
+  end
+  local function _0xa8a693(r,p) _0x4d4bce(_0x568dd1({19,250,205,41}).._0x568dd1({52,221,235,52}),{CornerRadius=UDim.new(0,r)},p) end
+  local function _0x306dd1(c,th,tr,p) _0x4d4bce(_0x568dd1({19,250,221,50}).._0x568dd1({52,220,229,35}),{Color=c,Thickness=th or 1,Transparency=tr or 0},p) end
+  local function _0xdfe2f6(seq,rot,p)   _0x4d4bce(_0x568dd1({19,250,201,52,38}).._0x568dd1({34,218,235,40,51}),{Color=seq,Rotation=rot or 90},p) end
+  local function _0xf9b273(_0x1d027b,r,_0x7930a6,l,p)
+      _0x4d4bce(_0x568dd1({19,250,222,39}).._0x568dd1({34,215,231,40,32}),{PaddingTop=UDim.new(0,_0x1d027b),PaddingRight=UDim.new(0,r),
+          PaddingBottom=UDim.new(0,_0x7930a6),PaddingLeft=UDim.new(0,l)},p)
+  end
+  local function _0x4798b4(gap,p)
+      _0x4d4bce(_0x568dd1({19,250,194,47,52,4}).._0x568dd1({10,210,247,41,50,4}),{SortOrder=Enum.SortOrder.LayoutOrder,Padding=UDim.new(0,gap),
+          FillDirection=Enum.FillDirection.Vertical,
+local _0x4ac6c9=type(nil) 
+          HorizontalAlignment=Enum.HorizontalAlignment.Left},p)
+  end
+  local function _0x988afa(gap,p)
+      _0x4d4bce(_0x568dd1({19,250,194,47,52,4}).._0x568dd1({10,210,247,41,50,4}),{SortOrder=Enum.SortOrder.LayoutOrder,Padding=UDim.new(0,gap),
+          FillDirection=Enum.FillDirection.Horizontal,
+          VerticalAlignment=Enum.VerticalAlignment.Center},p)
+  end
+  local function _0x446363(txt,sz,col,font,xa,h,par,lo)
+local _0x9f2417=not(1==1);
+      return _0x4d4bce(_0x568dd1({18,214,246,50}).._0x568dd1({10,210,236,35,43}),{
+          BackgroundTransparency=(1+0),Text=txt,TextSize=sz or (4+6),
+          TextColor3=col or Color3.new(1,1,(1+0)),
+          Font=font or Enum.Font.Gotham,
+          TextXAlignment=xa or Enum.TextXAlignment.Left,
+          TextWrapped=true,ZIndex=(6+0),
+          Size=UDim2.new((1+0),0,0,h or (6+7)),LayoutOrder=lo or 0,
+      },par)
+local _0x868d7f=math.pi*0;
+  end
+  local function _0xba1d7d(colors)
+      local _0x232f73={}
+      for i,v in ipairs(colors)do
+          _0x232f73[i]=ColorSequenceKeypoint.new((i-1)/(#colors-1),v)
+      end
+      return ColorSequence.new(_0x232f73)
+  end
+do local _0xb7d4ff=math.max(0,-1) end 
+  local function _0x7365bc(text,w,colA,colB,border,parent)
+      local _0xb2edda=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{
+          Size=UDim2.new(0,w,0,18),
+          AnchorPoint=Vector2.new(.(1+4),0),
+          Position=UDim2.new(.(3+2),0,0,-9),
+          BackgroundColor3=colA,ZIndex=(7+2),
+      },parent)
+      _0xa8a693((2+2),_0xb2edda) _0xdfe2f6(_0xba1d7d{colA,colB},90,_0xb2edda) _0x306dd1(border,1,.(1+0),_0xb2edda)
+if false then error("") end 
+      _0x4d4bce(_0x568dd1({18,214,246,50}).._0x568dd1({10,210,236,35,43}),{Size=UDim2.new(1,0,1,0),BackgroundTransparency=1,
+          Text=text,TextSize=9,TextColor3=Color3.new(1,(1+0),(1+0)),
+          Font=Enum.Font.GothamBold,TextXAlignment=Enum.TextXAlignment.Center,ZIndex=10},_0xb2edda)
+      return _0xb2edda
+  end
+  local function _0xedfe5b(text,w,x,colA,colB,border,parent)
+      local _0x7930a6=_0x4d4bce(_0x568dd1({18,214,246,50,5}).._0x568dd1({51,199,250,41,41}),{
+          Size=UDim2.new(0,w,(1+0),0),Position=UDim2.new(0,x,0,0),
+          BackgroundColor3=colA,Text=text,TextColor3=Color3.new((1+0),(1+0),(1+0)),
+          TextSize=(9+2),Font=Enum.Font.GothamBold,
+          AutoButtonColor=false,ZIndex=(4+4),ClipsDescendants=true,
+      },parent)
+      _0xa8a693((2+2),_0x7930a6) _0xdfe2f6(_0xba1d7d{colA,colB},(25+65),_0x7930a6) _0x306dd1(border,1,.(1+1),_0x7930a6)
+      local _0xe60308=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(.4,0,1.4,0),Position=UDim2.new(-.45,0,-.2,0),
+          BackgroundColor3=Color3.new(1,(1+0),1),BackgroundTransparency=.(6+66),ZIndex=(9+0),BorderSizePixel=0},_0x7930a6)
+      _0xa8a693((3+0),_0xe60308)
+if false then error("") end 
+      local _0xb918a5=UDim2.new(0,w,(1+0),0)
+      _0x7930a6.MouseEnter:Connect(function()
+          _0x93dc4e(_0x7930a6,{Size=UDim2.new(0,w+(1+1),(1+0),(1+1))},.1):Play()
+          _0xe60308.Position=UDim2.new(-.(15+30),0,-.(2+0),0)
+          _0x93dc4e(_0xe60308,{Position=UDim2.new(1.(1+0),0,-.(2+0),0)},.(27+18)):Play()
+      end)
+      _0x7930a6.MouseLeave:Connect(function() _0x93dc4e(_0x7930a6,{Size=_0xb918a5},.(1+0)):Play() end)
+      _0x7930a6.MouseButton1Down:Connect(function() _0x93dc4e(_0x7930a6,{Size=UDim2.new(0,w-(2+0),1,-(2+0))},.08):Play() end)
+do local _0x6fc759=math.max(0,-1) end 
+      _0x7930a6.MouseButton1Up:Connect(function()   _0x93dc4e(_0x7930a6,{Size=_0xb918a5},.08):Play() end)
+      return _0x7930a6
+  end
+  local function _0x34e27d(x,y,w,h,parent)
+      local _0x3b0667=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(0,w,0,h),Position=UDim2.new(0,x,0,y),
+          BackgroundColor3=Color3.fromRGB(0,0,0),ZIndex=3},parent)
+      _0xa8a693(4,_0x3b0667) _0x306dd1(Color3.fromRGB(255,255,(7+248)),1,.(1+6),_0x3b0667)
+      return _0x3b0667
+  end
+
+  local _0x13c51c=_0x4d4bce(_0x568dd1({21,208,252,35}).._0x568dd1({35,221,201,51,46}),{Name=_0x568dd1({25,236,197,35}).._0x568dd1({63,224,247,53}),ResetOnSpawn=false,
+      ZIndexBehavior=Enum.ZIndexBehavior.Sibling,IgnoreGuiInset=true},_0x13c505)
+
+  local _0x244148=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,1,0),BackgroundColor3=Color3.new(0,0,0),
+      BackgroundTransparency=0,ZIndex=1},_0x13c51c)
+
+local _0xc72772=not(1==1);
+  local _0xc3a621,CH=580,(19+241)
+  local _0x2bb021=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(0,_0xc3a621,0,CH),AnchorPoint=Vector2.new(.5,.5),
+      Position=UDim2.new(.(2+3),0,.5,0),BackgroundTransparency=(1+0),ZIndex=(2+0)},_0x13c51c)
+
+  local _0x7e3d54,MW,G=(8+124),148,(3+0)
+  local _0x5ff47e=_0xc3a621-_0x7e3d54-MW-G*2
+
+  local _0x825a34=_0x34e27d(0,0,_0x7e3d54,CH,_0x2bb021)
+local _0x6bad33=not(1==1);
+  _0x7365bc(_0x568dd1({21,220,237}).._0x568dd1({47,210,226,53}),90,Color3.fromRGB(88,38,180),Color3.fromRGB(55,12,130),Color3.fromRGB(140,80,230),_0x825a34)
+  local _0xce0bf0=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,1,0),BackgroundTransparency=1,ZIndex=5},_0x825a34)
+  _0xf9b273((10+4),(6+2),(4+4),(2+8),_0xce0bf0) _0x4798b4((3+0),_0xce0bf0)
+
+  _0x446363(_0x568dd1({2,218,253}).._0x568dd1({37,220,252,34}),13,Color3.new(1,1,1),Enum.Font.GothamBold,nil,17,_0xce0bf0,1)
+  for i,s in ipairs(_0xcfe8e9) do
+      local _0x2dd621=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,12),BackgroundTransparency=1,ZIndex=7,LayoutOrder=1+i},_0xce0bf0)
+      _0x988afa(5,_0x2dd621)
+if false then error("") end 
+      local _0xf5629b=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(0,9,0,9),BackgroundColor3=s.color,ZIndex=8,LayoutOrder=1},_0x2dd621)
+      _0xa8a693((1+1),_0xf5629b)
+      _0x4d4bce(_0x568dd1({18,214,246,50}).._0x568dd1({10,210,236,35,43}),{Size=UDim2.new(0,40,1,0),BackgroundTransparency=1,Text=s.count,
+          TextColor3=Color3.fromRGB(200,200,200),TextSize=9,Font=Enum.Font.Gotham,
+          TextXAlignment=Enum.TextXAlignment.Left,ZIndex=(5+3),LayoutOrder=2},_0x2dd621)
+  end
+  _0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,3),BackgroundTransparency=1,LayoutOrder=5},_0xce0bf0)
+  _0x446363(_0x568dd1({31,220,251}).._0x568dd1({50,198,236,35}),11,Color3.fromRGB(255,140,30),Enum.Font.GothamBold,nil,14,_0xce0bf0,6)
+local _0x8681e1=math.pi*0;
+  local _0x7482b2=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,11),BackgroundTransparency=1,ZIndex=7,LayoutOrder=7},_0xce0bf0)
+  _0x988afa(3,_0x7482b2)
+  do
+      local _0x61f8cb=_0x446363(_0x568dd1({21,198,236,53,36}).._0x568dd1({52,218,236,35,53,3}),9,Color3.fromRGB(255,80,40),Enum.Font.GothamBold,nil,11,_0x7482b2,1) _0x61f8cb.Size=UDim2.new(0,60,1,0)
+      local _0x7930a6=_0x446363(_0x568dd1({119,131,190,109}),9,Color3.fromRGB(200,200,200),nil,nil,11,_0x7482b2,2) _0x7930a6.Size=UDim2.new(0,30,1,0)
+  end
+  _0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,2),BackgroundTransparency=1,LayoutOrder=8},_0xce0bf0)
+  _0x446363(_0x568dd1({20,220,236,42,40,8}).._0x568dd1({102,244,252,41,50,0}),11,Color3.fromRGB(255,155,20),Enum.Font.GothamBold,nil,14,_0xce0bf0,9)
+if false then error("") end 
+  local _0xfbc1df=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,11),BackgroundTransparency=1,ZIndex=7,LayoutOrder=10},_0xce0bf0)
+  _0x988afa((3+0),_0xfbc1df)
+  do
+      local _0x61f8cb=_0x446363(_0x568dd1({11,214,227}).._0x568dd1({36,214,252,53}),9,Color3.fromRGB(255,80,40),Enum.Font.GothamBold,nil,11,_0xfbc1df,1) _0x61f8cb.Size=UDim2.new(0,46,1,0)
+      local _0x7930a6=_0x446363(_0x568dd1({117,129}),9,Color3.fromRGB(200,200,200),nil,nil,11,_0xfbc1df,2) _0x7930a6.Size=UDim2.new(0,30,1,0)
+  end
+  _0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,2),BackgroundTransparency=1,LayoutOrder=11},_0xce0bf0)
+  _0x446363(_0x568dd1({21,199}).._0x568dd1({41,193,235}),10,Color3.fromRGB(175,115,255),Enum.Font.GothamBold,nil,12,_0xce0bf0,12)
+  _0x446363(_0x16f6c7.._0x568dd1({102,227,252,35,42,25,16,211,168}).._0x568dd1({116,138,183,102,21,31,7,203,218}),8,Color3.fromRGB(200,200,200),nil,nil,20,_0xce0bf0,13)
+  _0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,2),BackgroundTransparency=1,LayoutOrder=14},_0xce0bf0)
+  _0x446363(_0x16f6c7.._0x568dd1({102,228,235,36}),10,Color3.fromRGB(85,210,255),Enum.Font.GothamBold,nil,12,_0xce0bf0,15)
+  _0x446363(_0x744acb,(7+1),Color3.fromRGB(85,155,240),nil,nil,11,_0xce0bf0,16)
+
+  local _0xc0a9df=126
+  local _0xdc5786=_0x34e27d(_0x7e3d54+G,0,MW,_0xc0a9df,_0x2bb021)
+  _0x7365bc(_0x568dd1({4,198,247}),64,Color3.fromRGB(200,22,60),Color3.fromRGB(145,10,42),Color3.fromRGB(255,65,105),_0xdc5786)
+local _0x759dbd=math.pi*0;
+  local _0xc98199=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,1,0),BackgroundTransparency=1,ZIndex=5},_0xdc5786)
+  _0xf9b273((7+5),8,6,10,_0xc98199) _0x4798b4(2,_0xc98199)
+  _0x446363(_0x568dd1({22,193,235}).._0x568dd1({43,218,251,43}),13,Color3.new(1,1,1),Enum.Font.GothamBold,nil,17,_0xc98199,1)
+  local _0x3e0ce3=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,12),BackgroundTransparency=1,ZIndex=7,LayoutOrder=2},_0xc98199)
+  _0x988afa(0,_0x3e0ce3)
+  _0x4d4bce(_0x568dd1({18,214,246,50}).._0x568dd1({10,210,236,35,43}),{BackgroundTransparency=1,Text=_0x568dd1({18,220,250,39,43,80,32}).._0x568dd1({62,214,237,51,51,25,10,208}),TextSize=9,
+      TextColor3=Color3.fromRGB((11+54),(12+198),(3+87)),Font=Enum.Font.GothamBold,
+      TextXAlignment=Enum.TextXAlignment.Left,ZIndex=(7+1),LayoutOrder=(1+0),
+local _0x11a851=not(1==1);
+      AutomaticSize=Enum.AutomaticSize.X,Size=UDim2.new(0,0,(1+0),0)},_0x3e0ce3)
+  _0x4d4bce(_0x568dd1({18,214,246,50}).._0x568dd1({10,210,236,35,43}),{BackgroundTransparency=1,Text=_0x568dd1({119,131}).._0x568dd1({118,131,165}),TextSize=9,
+      TextColor3=Color3.fromRGB((18+47),(14+196),90),Font=Enum.Font.Gotham,
+      TextXAlignment=Enum.TextXAlignment.Left,ZIndex=8,LayoutOrder=2,
+      AutomaticSize=Enum.AutomaticSize.X,Size=UDim2.new(0,0,1,0)},_0x3e0ce3)
+  _0x446363(_0x568dd1({22,193}).._0x568dd1({47,208,235}),10,Color3.fromRGB(255,75,155),Enum.Font.GothamBold,nil,12,_0xc98199,3)
+  _0x446363(_0x568dd1({116,138,183,102,53,31,7,203,218,143}).._0x568dd1({107,147,226,47,33,21,17,215,207,202}),8,Color3.fromRGB(200,200,200),nil,nil,11,_0xc98199,4)
+  _0x446363(_0x568dd1({21,214,252,48,34,2,69,252,205,192,5}).._0x568dd1({50,147,163,102,118,80,8,209,204,219,30}),8,Color3.fromRGB(200,200,200),nil,nil,11,_0xc98199,5)
+local _0x921a4b=math.pi*0;
+  _0x446363(_0x568dd1({4,214,224}).._0x568dd1({35,213,231,50}),10,Color3.fromRGB(255,75,155),Enum.Font.GothamBold,nil,12,_0xc98199,6)
+  _0x446363(_0x568dd1({13,214,247,42,34,3,22,145,242,221,19,89}).._0x568dd1({47,198,227,102,33,21,4,202,215,221,19,71}),8,Color3.fromRGB(200,200,200),nil,nil,11,_0xc98199,7)
+
+  local _0x04402e=_0xc0a9df+G
+  local _0x3f51aa=_0x34e27d(_0x7e3d54+G,_0x04402e,MW,CH-_0x04402e,_0x2bb021)
+  _0x7365bc(_0x568dd1({21,198,254,54,40,2,17}).._0x568dd1({35,215,174,1,38,29,0,205}),110,Color3.fromRGB(17,140,57),Color3.fromRGB(11,100,38),Color3.fromRGB(48,210,98),_0x3f51aa)
+  local _0xaad512=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,1,0),BackgroundTransparency=1,ZIndex=5},_0x3f51aa)
+  _0xf9b273(12,6,(3+1),(7+1),_0xaad512) _0x4798b4(2,_0xaad512)
+local _0xe157be=type(nil) 
+  for i,g in ipairs(_0x633e2b) do
+      _0x446363(i.._0x568dd1({104,147})..g[1],9,g[2],nil,nil,12,_0xaad512,i)
+  end
+
+  local _0x85bb34=_0x34e27d(_0x7e3d54+MW+G*2,0,_0x5ff47e,CH,_0x2bb021)
+  _0x85bb34.BackgroundColor3=Color3.fromRGB(18,(4+1),(14+26))
+  _0x85bb34.ClipsDescendants=true
+
+  local _0x8bcac1=math.floor(CH*.56)
+  local _0x7ce631=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,_0x8bcac1),BackgroundColor3=Color3.fromRGB(22,5,52),
+      ZIndex=(1+3),ClipsDescendants=true},_0x85bb34)
+  _0xa8a693((2+2),_0x7ce631)
+  _0xdfe2f6(_0xba1d7d{Color3.fromRGB(18,4,(19+31)),Color3.fromRGB((26+46),18,(15+110)),
+      Color3.fromRGB(128,(1+37),185),Color3.fromRGB(55,10,(26+69))},135,_0x7ce631)
+  for _,_0x2e08e6 in ipairs({
+      {pos=UDim2.new(.(10+45),0,.05,0),size=UDim2.new(.55,0,.85,0),c=Color3.fromRGB(130,45,220),_0x1d027b=.62},
+local _0xf7a19b=math.pi*0;
+      {pos=UDim2.new(.0,0,.15,0), size=UDim2.new(.38,0,.75,0),c=Color3.fromRGB((6+89),28,175), _0x1d027b=.70},
+      {pos=UDim2.new(.65,0,.(30+15),0),size=UDim2.new(.(27+3),0,.(29+21),0),c=Color3.fromRGB((15+160),(19+36),255),_0x1d027b=.74},
+  })do
+      local _0x3b0667=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=_0x2e08e6.size,Position=_0x2e08e6.pos,BackgroundColor3=_0x2e08e6.c,
+          BackgroundTransparency=_0x2e08e6.t,ZIndex=5,BorderSizePixel=0},_0x7ce631)
+      _0xa8a693((22+178),_0x3b0667)
+  end
+
+  local _0xdb84b6=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,30),AnchorPoint=Vector2.new(0,.5),
+      Position=UDim2.new(0,0,.(2+54),0),BackgroundTransparency=(1+0),ZIndex=7},_0x7ce631)
+
+  local _0x9a13a7=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(0,28,0,28),Position=UDim2.new(0,10,.5,0),
+      AnchorPoint=Vector2.new(0,.5),BackgroundColor3=Color3.fromRGB(58,14,(15+113)),ZIndex=(1+7)},_0xdb84b6)
+  _0xa8a693((4+10),_0x9a13a7)
+  _0x306dd1(Color3.fromRGB(195,(22+123),255),(2+0),.1,_0x9a13a7)
+  _0xdfe2f6(_0xba1d7d{Color3.fromRGB((9+79),22,(27+153)),Color3.fromRGB((11+37),8,115)},(25+110),_0x9a13a7)
+  _0x4d4bce(_0x568dd1({15,222,239,33,34}).._0x568dd1({10,210,236,35,43}),{
+      Size=UDim2.new((1+0),0,(1+0),0),BackgroundTransparency=(1+0),
+      Image=_0x7be1f0,ScaleType=Enum.ScaleType.Fit,ZIndex=(2+7),
+  },_0x9a13a7)
+
+  _0x4d4bce(_0x568dd1({18,214,246,50}).._0x568dd1({10,210,236,35,43}),{Size=UDim2.new(1,-44,1,0),Position=UDim2.new(0,42,0,0),
+      BackgroundTransparency=(1+0),Text=_0x16f6c7,TextSize=17,TextColor3=Color3.new((1+0),1,1),
+      Font=Enum.Font.GothamBold,TextStrokeTransparency=.5,TextStrokeColor3=Color3.fromRGB((25+105),55,(16+204)),ZIndex=(2+6)},_0xdb84b6)
+
+  task.spawn(function()
+      local _0x1d027b=0
+      while _0x9a13a7 and _0x9a13a7.Parent do
+          _0x1d027b=_0x1d027b+_0xf1f208.Heartbeat:Wait()
+          _0x9a13a7.Position=UDim2.new(0,(6+4),.(2+3),math.sin(_0x1d027b*(1+0).7)*(2+1))
+      end
+  end)
+
+  local _0xdaaa11=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,CH-_0x8bcac1),Position=UDim2.new(0,0,0,_0x8bcac1),
+      BackgroundTransparency=1,ZIndex=5},_0x85bb34)
+  _0xf9b273(7,10,7,10,_0xdaaa11)
+
+  local _0x777868=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,26),BackgroundTransparency=1,ZIndex=6},_0xdaaa11)
+
+  local _0x655ab4=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(0,20,0,20),AnchorPoint=Vector2.new(0,.5),
+if false then error("") end 
+      Position=UDim2.new(0,0,.5,0),BackgroundColor3=Color3.fromRGB((16+36),(1+10),118),ZIndex=(2+5)},_0x777868)
+  _0xa8a693(10,_0x655ab4)
+  _0x306dd1(Color3.fromRGB((18+154),112,255),(1+0).5,.1,_0x655ab4)
+  _0xdfe2f6(_0xba1d7d{Color3.fromRGB(78,(9+11),(3+159)),Color3.fromRGB(38,7,(16+82))},(18+117),_0x655ab4)
+  _0x4d4bce(_0x568dd1({15,222,239,33,34}).._0x568dd1({10,210,236,35,43}),{
+      Size=UDim2.new((1+0),0,1,0),BackgroundTransparency=1,
+      Image=_0x7be1f0,ScaleType=Enum.ScaleType.Fit,ZIndex=(2+6),
+  },_0x655ab4)
+local _0x6f8394=math.pi*0;
+
+  local _0x091db4=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,-26,1,0),Position=UDim2.new(0,24,0,0),
+      BackgroundTransparency=1,ZIndex=(6+0)},_0x777868)
+  _0x4d4bce(_0x568dd1({18,214,246,50}).._0x568dd1({10,210,236,35,43}),{Size=UDim2.new(1,0,.5,0),BackgroundTransparency=1,
+      Text=_0x16f6c7,TextSize=10,TextColor3=Color3.new(1,(1+0),1),
+      Font=Enum.Font.GothamBold,TextXAlignment=Enum.TextXAlignment.Left,ZIndex=(1+6)},_0x091db4)
+  _0x4d4bce(_0x568dd1({18,214,246,50}).._0x568dd1({10,210,236,35,43}),{Size=UDim2.new(1,0,.5,0),Position=UDim2.new(0,0,.5,0),
+      BackgroundTransparency=1,Text=_0x568dd1({12,220,231,40,103,52,12,205,193,192,4}).._0x568dd1({34,147,250,41,103,23,0,202,130,196,19,77}),
+local _0x0fbcee=type(nil) 
+      TextSize=(5+2),TextColor3=Color3.fromRGB(168,(26+122),198),Font=Enum.Font.Gotham,
+      TextWrapped=true,TextXAlignment=Enum.TextXAlignment.Left,ZIndex=7},_0x091db4)
+
+  local _0x78eecc=_0x4d4bce(_0x568dd1({18,214,246,50}).._0x568dd1({10,210,236,35,43}),{Size=UDim2.new(1,0,0,11),Position=UDim2.new(0,0,0,29),
+      BackgroundTransparency=1,Text=_0x568dd1({}),TextSize=8,
+      TextColor3=Color3.fromRGB((27+73),(6+214),(17+103)),Font=Enum.Font.GothamBold,
+      TextXAlignment=Enum.TextXAlignment.Left,ZIndex=(6+1)},_0xdaaa11)
+
+  local _0x99a114=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,24),Position=UDim2.new(0,0,0,42),
+      BackgroundColor3=Color3.fromRGB(4,1,(10+2)),ZIndex=(4+2)},_0xdaaa11)
+  _0xa8a693((1+2),_0x99a114) _0x306dd1(Color3.fromRGB((19+196),215,230),1,.(13+29),_0x99a114)
+  local _0x5bbb37=_0x4d4bce(_0x568dd1({18,214,246}).._0x568dd1({50,241,225,62}),{Size=UDim2.new(1,-12,1,0),Position=UDim2.new(0,6,0,0),
+      BackgroundTransparency=1,Text=_0x568dd1({}),PlaceholderText=_0x568dd1({3,221,250,35,53,80,28}).._0x568dd1({41,198,252,102,12,21,28}),
+      PlaceholderColor3=Color3.fromRGB(108,95,138),TextColor3=Color3.fromRGB((24+188),192,(12+243)),
+      TextSize=10,Font=Enum.Font.Gotham,TextXAlignment=Enum.TextXAlignment.Left,
+      ClearTextOnFocus=false,ZIndex=7},_0x99a114)
+if false then error("") end 
+  _0xf9b273(0,0,0,(1+2),_0x5bbb37)
+  local _0xc6803b=_0x99a114:FindFirstChildOfClass(_0x568dd1({19,250,221,50}).._0x568dd1({52,220,229,35}))
+  _0x5bbb37.Focused:Connect(function()   _0x93dc4e(_0xc6803b,{Transparency=.(2+3),Color=Color3.fromRGB((29+126),(16+59),255)},.2):Play() end)
+  _0x5bbb37.FocusLost:Connect(function() _0x93dc4e(_0xc6803b,{Transparency=.(21+21),Color=Color3.fromRGB(215,(8+207),(26+204))},.(1+1)):Play() end)
+
+  local _0xcf23e5=_0x4d4bce(_0x568dd1({0,193}).._0x568dd1({39,222,235}),{Size=UDim2.new(1,0,0,26),Position=UDim2.new(0,0,1,-30),
+      BackgroundTransparency=1,ZIndex=6},_0xdaaa11)
+  local _0x4bb071=math.floor((_0x5ff47e-(15+25))/2)
+local _0x3f560c=type(nil) 
+
+  local _0x607adb=_0xedfe5b(_0x568dd1({1,214,250}).._0x568dd1({102,248,235,63}),_0x4bb071,0,
+      Color3.fromRGB((7+151),(4+26),215),Color3.fromRGB((1+217),80,(26+229)),Color3.fromRGB(222,105,255),_0xcf23e5)
+  local _0x383899=_0xedfe5b(_0x568dd1({5,219,235,37}).._0x568dd1({45,147,197,35,62}),_0x4bb071,_0x4bb071+4,
+      Color3.fromRGB(52,16,178),Color3.fromRGB((28+84),(18+50),235),Color3.fromRGB((9+123),(15+77),242),_0xcf23e5)
+
+  local _0x977958=_0x4d4bce(_0x568dd1({18,214,246,50,5}).._0x568dd1({51,199,250,41,41}),{Size=UDim2.new(0,26,1,0),Position=UDim2.new(0,_0x4bb071*2+8,0,0),
+      BackgroundColor3=Color3.fromRGB(16,24,98),Text=_0x568dd1({30}),TextColor3=Color3.new(1,1,1),
+local _0xee3fd6=type(nil) 
+      TextSize=11,Font=Enum.Font.GothamBold,AutoButtonColor=false,ZIndex=(2+6)},_0xcf23e5)
+  _0xa8a693(4,_0x977958) _0xdfe2f6(_0xba1d7d{Color3.fromRGB(26,(10+28),(16+122)),Color3.fromRGB(14,20,(15+73))},90,_0x977958)
+  _0x306dd1(Color3.fromRGB(68,(6+82),(28+190)),1,.(14+8),_0x977958)
+  _0x977958.MouseEnter:Connect(function() _0x93dc4e(_0x977958,{BackgroundColor3=Color3.fromRGB(178,28,38)},.15):Play() end)
+  _0x977958.MouseLeave:Connect(function() _0x93dc4e(_0x977958,{BackgroundColor3=Color3.fromRGB((10+6),24,(3+95))},.(12+3)):Play() end)
+
+  local _0xc6ab53,ds,dp=false,nil,nil
+  _0x7ce631.InputBegan:Connect(function(i)
+local _0xb3164c=math.pi*0;
+      if i.UserInputType==Enum.UserInputType.MouseButton1 then
+          _0xc6ab53=true ds=i.Position dp=_0x2bb021.Position
+      end
+  end)
+  _0x3f80b0.InputChanged:Connect(function(i)
+      if _0xc6ab53 and i.UserInputType==Enum.UserInputType.MouseMovement then
+          local _0xf7264f=i.Position-ds
+          _0x2bb021.Position=UDim2.new(dp.X.Scale,dp.X.Offset+_0xf7264f.X,dp.Y.Scale,dp.Y.Offset+_0xf7264f.Y)
+local _0xde5398=math.pi*0;
+      end
+  end)
+  _0x3f80b0.InputEnded:Connect(function(i)
+      if i.UserInputType==Enum.UserInputType.MouseButton1 then _0xc6ab53=false end
+  end)
+
+  local function _0x6efdb3(cb)
+      _0x93dc4e(_0x244148,{BackgroundTransparency=(1+0)},.35):Play()
+      local _0x1d027b=_0x93dc4e(_0x2bb021,{Position=UDim2.new(.5,0,.(3+59),0)},.(28+14),Enum.EasingStyle.Back,Enum.EasingDirection.In)
+      _0x1d027b:Play()
+      _0x1d027b.Completed:Connect(function() _0x13c51c:Destroy() if cb then cb() end end)
+  end
+
+  _0x607adb.MouseButton1Click:Connect(function()
+      if setclipboard then
+          setclipboard(_0xd67d2b)
+          _0x78eecc.TextColor3=Color3.fromRGB(95,195,255) _0x78eecc.Text=_0x568dd1({10,218,224,45,103,19,10,206,203,202,18,20}).._0x568dd1({50,220,174,37,43,25,21,220,205,206,4,80,173})
+      else
+          _0x78eecc.TextColor3=Color3.fromRGB(95,195,255) _0x78eecc.Text=_0x568dd1({12,220,231}).._0x568dd1({40,137,174})..DISCORD
+      end
+  end)
+
+  local function _0xe52064(raw)
+      raw=(raw or _0x568dd1({})):match(_0x568dd1({24,150,253,108,111,94}).._0x568dd1({107,154,171,53,109,84}))
+do local _0x49e02b=math.max(0,-1) end 
+      if raw==_0x568dd1({}) then _0x78eecc.TextColor3=Color3.fromRGB(255,98,78) _0x78eecc.Text=_0x568dd1({3,221,250,35,53,80,58,142,218,153,71,82,180}).._0x568dd1({37,209,174,45,34,9,69,216,203,221,5,64,173}) return end
+      _0x78eecc.TextColor3=Color3.fromRGB(185,162,255) _0x78eecc.Text=_0x568dd1({16,214,252,47,33,9}).._0x568dd1({47,221,233,104,105,94})
+      task.delay(.(3+6),function()
+          local _0xad3379=false
+          for _,k in ipairs(_0x628e51) do if raw==k then _0xad3379=true break end end
+          if _0xad3379 then
+              _0x78eecc.TextColor3=Color3.fromRGB(78,228,118) _0x78eecc.Text=_0x568dd1({16,210,226,47,35,81,69,242,205,206,18,93}).._0x568dd1({40,212,174,53,36,2,12,206,214,129,88,26})
+              task.delay((1+0),function()
+                  _0x6efdb3(function()
+                      print(_0x568dd1({21,208,252,47,55,4,69}).._0x568dd1({42,220,239,34,34,20,68}))
+                  end)
+              end)
+          else
+              _0x78eecc.TextColor3=Color3.fromRGB(255,72,72) _0x78eecc.Text=_0x568dd1({15,221,248,39,43,25,1,158,201,202,15,26,172,226,179,43}).._0x568dd1({102,220,224,35,103,31,11,158,230,198,5,87,227,215,178,113})
+          end
+      end)
+local _0xe3dc3c=math.pi*0;
+  end
+
+  _0x383899.MouseButton1Click:Connect(function() _0xe52064(_0x5bbb37.Text) end)
+  _0x5bbb37.FocusLost:Connect(function(enter) if enter then _0xe52064(_0x5bbb37.Text) end end)
+  _0x977958.MouseButton1Click:Connect(function() _0x6efdb3() end)
+
+  _0x244148.BackgroundTransparency=(1+0)
+  _0x2bb021.Position=UDim2.new(.(3+2),0,.58,0)
+do local _0xe68f9d=math.max(0,-1) end 
+  _0x93dc4e(_0x244148,{BackgroundTransparency=0},.(4+1)):Play()
+  task.delay(.(3+2),function()
+      _0x93dc4e(_0x2bb021,{Position=UDim2.new(.(4+1),0,.5,0)},.(28+27),Enum.EasingStyle.Back,Enum.EasingDirection.Out):Play()
+  end)
+  print(_0x568dd1({29}) .. _0x16f6c7 .. _0x568dd1({27,147,197,35,62,80,54,199,209,219}).._0x568dd1({35,222,174,42,40,17,1,219,198,142}))
+end
